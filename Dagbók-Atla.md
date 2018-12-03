@@ -5,4 +5,4 @@
  Bjó til organizational unit fyrir alla notendur og starfsmenn. 🥇 
 
 ## Dagur 2 3.13.2018
- Gerðum heimasvæði og vefsæði fyrir Tölvubraut
+ Gerðum heimasvæði og vefsæði fyrir Tölvubraut 💯 
