@@ -3,3 +3,6 @@
 
 # 29.11.2018
 ### Bjó til alla notendur og functions fyrir notendanöfn
+
+# 3.12.2018
+### Við gerðum vefsvæði fyrir notnendur
