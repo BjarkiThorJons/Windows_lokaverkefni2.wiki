@@ -8,4 +8,4 @@
  Gerðum heimasvæði og vefsæði fyrir Tölvubraut 💯 
 
 ## Dagur 4 6.12.2018
- gerðum Graphical Interface og limit á notenda skjölin
+ gerðum Graphical Interface og limit á notenda skjölin 🐯
