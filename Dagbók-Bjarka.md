@@ -6,3 +6,6 @@
 
 # 3.12.2018
 ### Við gerðum vefsvæði fyrir notnendur
+
+# 6.12.2018
+### Við bættum við guið að búa til nýja nemendur
